@@ -285,7 +285,7 @@ export default function DeepfakeKnowledgePage() {
               <Card className="border-secondary/20">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <AlertTriangle className="w-5 h-5 text-destructive" />
+                    <AlertTriangle className="w-6 h-5 text-destructive" />
                     The Growing Threat
                   </CardTitle>
                 </CardHeader>
@@ -304,7 +304,7 @@ export default function DeepfakeKnowledgePage() {
 
             <div className="mb-12">
               <h3 className="text-2xl font-serif font-bold mb-6 text-center">Types of Deepfake Technology</h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
                 {deepfakeTypes.map((type, index) => (
                   <Card key={index} className="hover:shadow-lg transition-all duration-300 h-64 flex flex-col">
                     <CardHeader className="pb-3 flex-shrink-0">
@@ -476,7 +476,7 @@ export default function DeepfakeKnowledgePage() {
                     >
                       <CardContent className="p-4 text-center h-full flex flex-col justify-between">
                         <div className="flex-1">
-                          <div className="text-2xl mb-2">{step.icon}</div>
+                          {/* <div className="text-2xl mb-2">{step.icon}</div> */}
                           <h3 className="font-semibold text-sm mb-2">{step.title}</h3>
                           <p className="text-xs text-muted-foreground line-clamp-3">{step.description}</p>
                         </div>
@@ -499,7 +499,7 @@ export default function DeepfakeKnowledgePage() {
               <Card className="mt-8 bg-primary/5 border-primary/20">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <span className="text-2xl">{deepfakeSteps[currentStep].icon}</span>
+                    {/* <span className="text-2xl">{deepfakeSteps[currentStep].icon}</span> */}
                     Step {currentStep + 1}: {deepfakeSteps[currentStep].title}
                   </CardTitle>
                 </CardHeader>

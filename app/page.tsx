@@ -21,7 +21,7 @@ import {
 import StickyHeader from "@/components/sticky-header"
 import Link from "next/link"
 
-export default function HomePage() {
+export default function   HomePage() {
   const [isVisible, setIsVisible] = useState(false)
 
   useEffect(() => {
@@ -132,23 +132,23 @@ export default function HomePage() {
               </Link>
 
               <Link href="/deepfake-detection">
-                <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-accent/50 cursor-pointer">
+                <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-primary/50 cursor-pointer">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                      <Search className="w-6 h-6 text-accent-foreground" />
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                      <Search className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className="font-serif font-semibold text-xl mb-3">Deepfakes Detection</h3>
                     <p className="text-muted-foreground mb-4">
                       Use cutting-edge AI tools to analyze and verify the authenticity of digital media content.
                     </p>
-                    <div className="flex items-center text-accent-foreground font-medium group-hover:translate-x-2 transition-transform">
+                    <div className="flex items-center text-primary font-medium group-hover:translate-x-2 transition-transform">
                       Start Detecting <ArrowRight className="w-4 h-4 ml-2" />
                     </div>
                   </CardContent>
                 </Card>
               </Link>
 
-              <Link href="/ai-manipulation-trends">
+              {/* <Link href="/ai-manipulation-trends">
                 <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-primary/50 cursor-pointer">
                   <CardContent className="p-6">
                     <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
@@ -163,7 +163,7 @@ export default function HomePage() {
                     </div>
                   </CardContent>
                 </Card>
-              </Link>
+              </Link> */}
 
               <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-secondary/50">
                 <CardContent className="p-6">
@@ -183,7 +183,7 @@ export default function HomePage() {
               <Link href="/ai-manipulation-trends">
                 <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-primary/50 cursor-pointer">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                    <div className="w-12 h-17 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
                       <TrendingUp className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className="font-serif font-semibold text-xl mb-3">AI Manipulation Trends & News</h3>
@@ -215,16 +215,16 @@ export default function HomePage() {
               </Link>
 
               <Link href="/ai-mythbusters">
-                <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-accent/50 cursor-pointer">
+                <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-2 hover:border-primary/50 cursor-pointer">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                      <HelpCircle className="w-6 h-6 text-accent-foreground" />
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                      <HelpCircle className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className="font-serif font-semibold text-xl mb-3">AI Mythbusters</h3>
                     <p className="text-muted-foreground mb-4">
                       Debunk common AI myths and misconceptions with evidence-based explanations and examples.
                     </p>
-                    <div className="flex items-center text-accent-foreground font-medium group-hover:translate-x-2 transition-transform">
+                    <div className="flex items-center text-primary font-medium group-hover:translate-x-2 transition-transform">
                       Bust Myths <ArrowRight className="w-4 h-4 ml-2" />
                     </div>
                   </CardContent>

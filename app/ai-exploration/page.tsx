@@ -358,9 +358,9 @@ export default function AIExplorationPage() {
 
       {/* Filters */}
       <section className="py-8 px-4 bg-muted/30">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-1xl mx-auto">
           <div className="flex flex-col lg:flex-row gap-6 items-center justify-between">
-            <div className="flex flex-wrap gap-2">
+            <div className="flex items-center gap-2">
               <span className="text-sm font-medium text-muted-foreground mr-2">Categories:</span>
               {categories.map((category) => (
                 <Button
@@ -376,7 +376,7 @@ export default function AIExplorationPage() {
             </div>
 
             <div className="flex items-center gap-2">
-              <span className="text-sm font-medium text-muted-foreground">Difficulty:</span>
+              <span className="text-sm font-medium text-muted-foreground ">Difficulty:</span>
               {["All", "Beginner", "Intermediate", "Advanced"].map((difficulty) => (
                 <Button
                   key={difficulty}

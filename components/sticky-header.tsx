@@ -52,14 +52,14 @@ export default function StickyHeader() {
                   Start Learning
                 </Link>
               </Button>
-              <Button
+              {/* <Button
                 variant="secondary"
                 size="lg"
                 className="text-base px-6 py-3 group transition-all duration-300 hover:scale-105"
               >
                 <Target className="w-4 h-4 mr-2 group-hover:rotate-12 transition-transform" />
                 Take the Quiz
-              </Button>
+              </Button> */}
               <Button
                 variant="outline"
                 size="lg"
